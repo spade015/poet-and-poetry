@@ -1,0 +1,7 @@
+{
+  "name": "Poet",
+  "description": "Transform ordinary thoughts, feelings, and emotions into extraordinary, unforgettable poetic prose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
